@@ -1,0 +1,6 @@
+{
+  "name": "RYK Street Racer",
+  "description": "Colorful 3-lane arcade street racing game with a red sports car, traffic dodging, coins, rising speed, and live engine sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

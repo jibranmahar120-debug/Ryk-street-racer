@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">RYK Street Racer</string>
+    <string name="title_ryk">RYK</string>
+    <string name="title_street_racer">STREET RACER</string>
+    <string name="action_start">START RACE</string>
+    <string name="action_restart">RACE AGAIN</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_home">TITLE</string>
+    <string name="action_pause">Pause game</string>
+    <string name="action_sound_on">Mute engine sound</string>
+    <string name="action_sound_off">Unmute engine sound</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_best">BEST</string>
+    <string name="label_coins">COINS</string>
+    <string name="label_speed_unit">KM/H</string>
+    <string name="label_top_speed">TOP SPEED</string>
+    <string name="label_near_miss">NEAR MISS</string>
+    <string name="label_new_best">NEW BEST!</string>
+    <string name="label_game_over">GAME OVER</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="hint_swipe">SWIPE LEFT / RIGHT</string>
+    <string name="hint_tap">OR TAP SIDES</string>
+    <string name="cd_hero_banner">RYK Street Racer red sports car speeding down a golden hour highway</string>
+    <string name="cd_game_road">Three-lane racing highway</string>
+    <string name="cd_steer_left">Steer left</string>
+    <string name="cd_steer_right">Steer right</string>
+</resources>
